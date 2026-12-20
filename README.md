@@ -2,9 +2,11 @@
 
 # Hi, I'm hyyy 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=2F81F7&center=true&vCenter=true&width=560&lines=AI+Agent+%26+LLM+Applications;GIS+%C3%97+AI;Building+in+Public" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=2F81F7&center=true&vCenter=true&width=560&lines=AI+Application+Engineer;Agent+Developer;Building+in+Public" alt="Typing SVG" />
 
-**把大模型能力，做成真正能用的产品。**
+**AI 应用开发工程师 / Agent 开发工程师**
+
+把大模型能力，做成真正能用的产品。
 
 [![个人主页](https://img.shields.io/badge/个人主页-bRight-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white)](http://1.15.132.167)
 [![抖音](https://img.shields.io/badge/抖音-AIGC--向前-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.douyin.com/search/AIGC-%E5%90%91%E5%89%8D)
@@ -14,9 +16,9 @@
 ## 正在做 / 想做的事
 
 - 🤖 **AI 应用落地**：把大模型能力做成真正能用的产品与工作流，而不是 Demo
-- 🧩 **Agent 系统**：多智能体协同、工具调用（MCP）、任务编排与评测
-- 📚 **RAG / GraphRAG**：知识图谱构建、混合检索与可追溯问答
-- 🗺️ **空间智能**：GIS 背景 × AI，把地理空间理解带进智能体
+- 🧩 **Agent 系统**：记忆管理、工具调用闭环（MCP）、多智能体协同与任务编排
+- 📚 **RAG 全链路**：文档解析、切分、向量化、混合检索、重排与评测
+- 🕸️ **GraphRAG 全链路**：实体关系抽取、知识图谱构建、图上推理与可追溯问答
 - 🌱 正在精进：后端工程化、Agent 系统设计、部署与运维
 
 ## 技术栈
@@ -42,6 +44,6 @@
 
 <div align="center">
 
-*既看得见山川，也造得出智能体。*
+*喜欢 vibe coding，想到什么就动手做出来。*
 
 </div>
