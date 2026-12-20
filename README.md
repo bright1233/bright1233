@@ -33,36 +33,37 @@
 
 ## 模块 / Modules
 
-### RAG & GraphRAG / 检索与知识图谱
+### RAG pipeline / RAG 全链路
 
-文档解析、切分、向量化、混合检索、重排、评测；实体关系抽取、图构建与图上推理。
+建设中…
 
-- [geo-graph-rag-public](https://github.com/bright1233/geo-graph-rag-public) — 地质矿产 GraphRAG 知识管理与溯源问答
-- [AssistGenAgent-public](https://github.com/bright1233/AssistGenAgent-public) — RAG/GraphRAG 混合检索客服系统
-- 更多内容建设中…
+### GraphRAG & knowledge graph / 知识图谱
 
-### Agent memory & tool use / 记忆与工具调用
+建设中…
 
-Agent 记忆管理、工具调用闭环（MCP）、多智能体协同与任务编排。
+### Knowledge & memory / 知识与记忆
 
-- [finance-agent-public](https://github.com/bright1233/finance-agent-public) — LangGraph + MCP 多智能体投研平台
-- [xiaoying-short-video-script-agent](https://github.com/bright1233/xiaoying-short-video-script-agent) — 短视频脚本 Agent
-- MCP 工具集建设中…
+建设中…
 
-### AI applications / AI 应用落地
+### Tool use & MCP / 工具调用闭环
 
-把大模型能力做成能跑、能用、有人用的产品，跑在自己的服务器上。
+建设中…
 
-- [个人主页](http://1.15.132.167) — bRight，部署在腾讯云服务器
-- Agent 在线 Demo 建设中…
+### Multi-agent systems / 多智能体系统
 
-### Vibe coding lab / 实验室
+建设中…
 
-喜欢 vibe coding，想到什么就动手做出来，小步快跑、持续迭代。
+### Agent evaluation / Agent 评测
 
-- [Todo-be-better](https://github.com/bright1233/Todo-be-better) — 个人效率管理
-- [yolo_detect](https://github.com/bright1233/yolo_detect) — 行人检测与人流量统计
-- 小程序建设中…
+建设中…
+
+### AI app deployment / AI 应用落地与部署
+
+建设中…
+
+### Coding-agent workflow / Coding-agent 工作流
+
+建设中…
 
 ## 精选项目
 
