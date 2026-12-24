@@ -47,7 +47,9 @@
 
 ### Tool use & MCP / 工具调用闭环
 
-建设中…
+让 Agent 真正动手干活：工具定义、参数校验、调用编排、结果回填与失败重试。协议层跟踪 MCP（Agent↔工具）· A2A（Agent↔Agent）· AG-UI（Agent↔界面）。
+
+- [mcp-context-cost](https://github.com/bright1233/mcp-context-cost)：MCP 工具定义到底吃多少上下文？实测 7 个官方服务器（典型组合 14,277 tokens），裁剪可省约 69% 且选工具准确率不降（24/24 对照实验）
 
 ### Multi-agent systems / 多智能体系统
 
