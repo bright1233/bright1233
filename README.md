@@ -31,7 +31,7 @@
 
 `LangGraph` · `MCP` · `RAG / GraphRAG` · `PostGIS` · `pgvector` · `LoRA` · `Celery` · `YOLO`
 
-## 模块 / Modules
+## 研究专题 / Research
 
 ### RAG pipeline / RAG 全链路
 
