@@ -43,7 +43,9 @@
 
 ### Knowledge & memory / 知识与记忆
 
-建设中…
+让 Agent 记住事、且在需要时想得起来：记忆的写入、巩固、召回与遗忘，中文场景的特殊处理。
+
+- [chinese-memory-recall](https://github.com/bright1233/chinese-memory-recall)：中文记忆召回该怎么搭？360 条记忆、142 个查询实测——英文默认空格分词 Recall@1≈0，单字 BM25 常规查询 100% 全对，jieba 全程垫底，同义改写下向量召回胜出，融合会被弱路拖累
 
 ### Tool use & MCP / 工具调用闭环
 
