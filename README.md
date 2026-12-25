@@ -60,6 +60,20 @@
 
 ---
 
+### 🏗️ 工程选型与架构
+
+> 综述公开资料 + 量化实验 + 决策表，把“怎么选、怎么做”说清楚。
+
+| 课题 | 研究 | 一句话结论 |
+| :--- | :--- | :--- |
+| 🧱 **Harness 工程** | [agent-harness-engineering](https://github.com/bright1233/agent-harness-engineering) | 七层骨架，确定性代码管不变量、模型管判断；无重试成功率仅 16.9%，压缩 70% 触发是拐点 |
+| 🧠 **记忆管理** | [agent-memory-management](https://github.com/bright1233/agent-memory-management) | 记忆全存预算越大冲突越高，只合并留最新最优；写入一刀切有害，巩固要门控 |
+| 🗄️ **数据库选型** | [ai-database-selection](https://github.com/bright1233/ai-database-selection) | 默认 PostgreSQL+pgvector 一库打天下，先数清查询形状，再决定养几个系统 |
+| 🤖 **模型选型** | [model-selection-guide](https://github.com/bright1233/model-selection-guide) | 单价不等于单任务成本；按难度路由成本降到 22%，五步选型流程加测算模板 |
+| 🤝 **多智能体协作** | [multi-agent-collaboration](https://github.com/bright1233/multi-agent-collaboration) | 耦合度决定协作模式；多 Agent 买的是延迟和上限，性价比最高永远是单 Agent |
+
+---
+
 ### 💭 我对 Agent 和 AI 应用的一些看法
 
 - **机会比焦虑多。** 模型每强一分，能做的应用就多一圈。与其担心被替代，不如先动手把新能力变成产品。
