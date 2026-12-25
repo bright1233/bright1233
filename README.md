@@ -13,6 +13,8 @@
 
 </div>
 
+---
+
 ## 正在做 / 想做的事
 
 - 🤖 **AI 应用落地**：把大模型能力做成真正能用的产品与工作流，而不是 Demo
@@ -27,47 +29,28 @@
 
 <img src="https://skillicons.dev/icons?i=python,fastapi,vue,ts,postgres,mysql,neo4j,docker,git,linux,vscode" alt="Tech Stack" />
 
+`LangGraph` · `MCP` · `RAG / GraphRAG` · `PostGIS` · `pgvector` · `LoRA` · `Celery` · `YOLO`
+
 </div>
 
-`LangGraph` · `MCP` · `RAG / GraphRAG` · `PostGIS` · `pgvector` · `LoRA` · `Celery` · `YOLO`
+---
 
 ## 研究专题 / Research
 
-### RAG pipeline / RAG 全链路
+> 针对真实问题做小而完整的研究：自己实现、实测验证、结论带数据。每个专题持续更新。
 
-建设中…
+| 专题 | 研究 | 一句话结论 |
+| --- | --- | --- |
+| 🧠 知识与记忆 | [chinese-memory-recall](https://github.com/bright1233/chinese-memory-recall) | 中文记忆召回实测（360 条记忆 · 142 查询）：英文默认空格分词 Recall@1≈0，单字 BM25 常规查询 100% 全对，jieba 全程垫底，同义改写下向量胜出 |
+| 🛠️ 工具调用闭环 | [mcp-context-cost](https://github.com/bright1233/mcp-context-cost) | MCP 工具定义实测 7 个官方服务器（典型组合 14,277 tokens），裁剪省约 69% 且选工具准确率不降（24/24 对照） |
+| 📚 RAG 全链路 | *建设中…* | |
+| 🕸️ 知识图谱 | *建设中…* | |
+| 🤝 多智能体系统 | *建设中…* | |
+| 📏 Agent 评测 | *建设中…* | |
+| 🚀 AI 应用落地与部署 | *建设中…* | |
+| 💻 Coding-agent 工作流 | *建设中…* | |
 
-### GraphRAG & knowledge graph / 知识图谱
-
-建设中…
-
-### Knowledge & memory / 知识与记忆
-
-让 Agent 记住事、且在需要时想得起来：记忆的写入、巩固、召回与遗忘，中文场景的特殊处理。
-
-- [chinese-memory-recall](https://github.com/bright1233/chinese-memory-recall)：中文记忆召回该怎么搭？360 条记忆、142 个查询实测——英文默认空格分词 Recall@1≈0，单字 BM25 常规查询 100% 全对，jieba 全程垫底，同义改写下向量召回胜出，融合会被弱路拖累
-
-### Tool use & MCP / 工具调用闭环
-
-让 Agent 真正动手干活：工具定义、参数校验、调用编排、结果回填与失败重试。协议层跟踪 MCP（Agent↔工具）· A2A（Agent↔Agent）· AG-UI（Agent↔界面）。
-
-- [mcp-context-cost](https://github.com/bright1233/mcp-context-cost)：MCP 工具定义到底吃多少上下文？实测 7 个官方服务器（典型组合 14,277 tokens），裁剪可省约 69% 且选工具准确率不降（24/24 对照实验）
-
-### Multi-agent systems / 多智能体系统
-
-建设中…
-
-### Agent evaluation / Agent 评测
-
-建设中…
-
-### AI app deployment / AI 应用落地与部署
-
-建设中…
-
-### Coding-agent workflow / Coding-agent 工作流
-
-建设中…
+---
 
 ## 精选项目
 
