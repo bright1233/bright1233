@@ -27,9 +27,17 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,vue,ts,postgres,mysql,neo4j,docker,git,linux,vscode" alt="Tech Stack" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,vue,ts,postgres,neo4j,redis,docker,git,linux,vscode" alt="Tech Stack" />
 
-`LangGraph` · `MCP` · `RAG / GraphRAG` · `PostGIS` · `pgvector` · `LoRA` · `Celery` · `YOLO`
+| 类别 | 代表 |
+| --- | --- |
+| 编程语言 | Python · TypeScript · SQL |
+| AI / Agent | LangGraph · MCP · RAG / GraphRAG · LoRA 微调 |
+| 应用框架 | FastAPI · Celery · Vue 3 |
+| 数据存储 | PostgreSQL · pgvector · Neo4j · Redis |
+| 部署运维 | Docker · Linux · Nginx |
+| 开发工具 | VS Code · Git |
+| AI 辅助工具 | Codex · Muse |
 
 </div>
 
