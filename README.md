@@ -51,12 +51,12 @@
 | :--- | :--- | :--- |
 | 🧠 **知识与记忆** | [chinese-memory-recall](https://github.com/bright1233/chinese-memory-recall) | 中文记忆召回实测（360 条记忆 · 142 查询）：英文默认空格分词 Recall@1≈0，单字 BM25 常规查询 100% 全对，jieba 全程垫底，同义改写下向量胜出 |
 | 🛠️ **工具调用闭环** | [mcp-context-cost](https://github.com/bright1233/mcp-context-cost) | MCP 工具定义实测 7 个官方服务器（典型组合 14,277 tokens），裁剪省约 69% 且选工具准确率不降（24/24 对照） |
-| 📚 RAG 全链路 | *建设中…* | |
-| 🕸️ 知识图谱 | *建设中…* | |
-| 🤝 多智能体系统 | *建设中…* | |
-| 📏 Agent 评测 | *建设中…* | |
-| 🚀 AI 应用落地与部署 | *建设中…* | |
-| 💻 Coding-agent 工作流 | *建设中…* | |
+| 📚 **RAG 全链路** | [chinese-chunking-rag](https://github.com/bright1233/chinese-chunking-rag) | 中文切分实测（40 篇 · 120 问 · 8 策略）：按段落切召回最高且成本最低，固定 200 字切碎 12.5% 答案句，重叠防切碎但不涨召回 |
+| 🕸️ **知识图谱** | [chinese-entity-alias](https://github.com/bright1233/chinese-entity-alias) | 中文实体别名消歧实测（316 提及全配对）：向量相似 F1 仅 0.277 不能拍板合并，拼音是关键信号，规则组合 F1 0.822 |
+| 🤝 **多智能体系统** | [agent-orchestration-cost](https://github.com/bright1233/agent-orchestration-cost) | 并行编排模拟实测：下游 4 并发时加速天花板约 3.1×，小任务拆太细反而比串行慢一倍，先摸清配额再拆 Agent |
+| 📏 **Agent 评测** | [llm-judge-bias](https://github.com/bright1233/llm-judge-bias) | LLM-as-Judge 偏差实测：事实型问答交换位置零翻转、长度对照不被带偏；主观质量判断未覆盖，不能外推 |
+| 🚀 **AI 应用落地与部署** | [small-server-agent-capacity](https://github.com/bright1233/small-server-agent-capacity) | 2C4G 容量压测：50 并发流式零错误、内存峰值 131MB，瓶颈是 CPU 排队不是内存，一个阻塞调用毁整机 |
+| 💻 **Coding-agent 工作流** | [coding-context-dilution](https://github.com/bright1233/coding-context-dilution) | 上下文稀释实测：无关文件加到 20 个，改 bug 准确率仍 30/30，代价是上下文涨 7.8 倍——先约束你的是 token 成本 |
 
 ---
 
